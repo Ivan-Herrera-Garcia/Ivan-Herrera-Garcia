@@ -8,8 +8,26 @@ Actualmente colaboro en **API Inmuebles & Asesores S.A. de C.V.** en **Torreón,
 
 ### 💼 Experiencia Profesional
 
+#### 🏢 Fullstack Developer – Métrica Móvil
+📆 2025 – Presente
+
+- Desarrollo y escalamiento de plataforma web de **Psicología Positiva** de alta seguridad:
+  - Frontend en **Angular 18+** y backend en **Node.js**.
+  - Arquitectura de base de datos en **PostgreSQL** y **APIs REST** para plataforma web y app móvil.
+  - Almacenamiento seguro en **Google Cloud Platform (GCP Buckets)** y comunicación vía **Google Mail API**.
+  - Autenticación **OAuth2** con Google y Microsoft para usuarios multiplataforma.
+  - Optimización de seguridad bajo estándar **ISO 27001:2022**, logrando calificación perfecta en auditorías de Google.
+
+#### 🏢 Fullstack Developer – Servicios Freelancer  
+📆 2024 – Presente
+
+- Creación y configuración de Tienda en Línea Shopify **[SAFEDI](https://safediconceptstore.com/)** con funcionalidades como:  
+  - Visualización de productos (Cosméticos).
+  - Alta de inventario.
+  - Configuración de plantilla (Modificación de código .liquid).
+
 #### 🏢 Fullstack Developer – API Inmuebles & Asesores S.A. de C.V.  
-📆 Abril 2023 – Actualidad
+📆 Abril 2023 – Septiembre 2025
 
 - Desarrollo de la plataforma inmobiliaria **[Propiedades México](https://www.propiedadesmexico.com/Es)** con funcionalidades como:  
   - Visualización de propiedades en todo México. 
@@ -20,15 +38,6 @@ Actualmente colaboro en **API Inmuebles & Asesores S.A. de C.V.** en **Torreón,
   - Seguimiento de clientes y actividades.  
   - Administración de asesores.
 - Desarrollo fullstack en frontend, backend y base de datos.
-
-#### 🏢 Fullstack Developer – Servicios Freelancer  
-📆 2024 - Actualidad
-
-- Creación y configuracion de Tienda en Linea Shopify **[SAFEDI](https://safediconceptstore.com/)** con funcionalidades como:  
-  - Visualización de productos (Cosmeticos).
-  - Alta de inventario.
-  - Configuración de plantilla (Modificación de codigo .liquid).
----
 
 ### 🧰 Tecnologías y Lenguajes
 
